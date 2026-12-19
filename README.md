@@ -8,5 +8,8 @@
 </p>
 
 <p align="center">
-  <img src="./assets/blue-hour.svg" width="100%" alt="A commuter train crosses the waterfront at blue hour." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/line-87-still.svg" />
+    <img src="./assets/line-87.svg" width="100%" alt="A commuter train crosses the waterfront at blue hour." />
+  </picture>
 </p>

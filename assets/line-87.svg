@@ -10,12 +10,10 @@
     #horizon {stop-color:#2886f9}
     .stars {opacity:.96}
   }
-  @media (prefers-reduced-motion:no-preference) {
-    .train {animation:cross 21s linear -10s infinite}
-    .water {animation:glint 4s ease-in-out infinite alternate}
-    @keyframes cross {from{transform:translate(-490px,0)}to{transform:translate(1620px,0)}}
-    @keyframes glint {from{opacity:.3}to{opacity:.85}}
-  }
+  .train {animation:cross 21s linear -10s infinite}
+  .water {animation:glint 4s ease-in-out infinite alternate}
+  @keyframes cross {from{transform:translate(-490px,0)}to{transform:translate(1620px,0)}}
+  @keyframes glint {from{opacity:.3}to{opacity:.85}}
 </style>
 <defs>
   <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
